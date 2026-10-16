@@ -7,8 +7,10 @@ Dungeon Master AI is an experimental desktop application for solo D&D 5e and hos
 | Topic | Canonical guide |
 | --- | --- |
 | Overview and installation | [README](https://github.com/kiselyovd/dungeon-master-ai/blob/main/README.md) |
+| First adventure and joining a room | [Getting started](https://github.com/kiselyovd/dungeon-master-ai/blob/main/docs/GETTING_STARTED.md) |
+| Providers, credentials and optional runtimes | [Configuration](https://github.com/kiselyovd/dungeon-master-ai/blob/main/docs/CONFIGURATION.md) |
 | Downloads and version notes | [GitHub Releases](https://github.com/kiselyovd/dungeon-master-ai/releases) |
-| All documentation | [Repository documentation](https://github.com/kiselyovd/dungeon-master-ai/tree/main/docs) |
+| All documentation | [Documentation index](https://github.com/kiselyovd/dungeon-master-ai/blob/main/docs/README.md) |
 | Architecture and process ownership | [Architecture](https://github.com/kiselyovd/dungeon-master-ai/blob/main/ARCHITECTURE.md) |
 | Development and checks | [Contributing](https://github.com/kiselyovd/dungeon-master-ai/blob/main/CONTRIBUTING.md) |
 | Packaging and publication | [Release guide](https://github.com/kiselyovd/dungeon-master-ai/blob/main/docs/RELEASE.md) |
